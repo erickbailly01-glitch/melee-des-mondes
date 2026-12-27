@@ -71,6 +71,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .menu #top,.menu #score,.menu #pad{display:none}
 /* message de fin */
 #over{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:10px;background:#0009;text-align:center;padding:10px}
+#over{z-index:5}#stage:has(#over:not([hidden]))~#pad{visibility:hidden}
 #over h2{margin:0;font-size:34px;line-height:1.05}#over p{margin:0}#over div{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 </style>
 <header id="top"><b id="where"></b>
